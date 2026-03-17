@@ -1,0 +1,56 @@
+/* ============================================
+   Typography Specimen Component
+   ============================================ */
+
+.type-specimen {
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--surface-border);
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-6);
+}
+
+.type-specimen__preview {
+  flex: 1;
+  color: var(--color-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.type-specimen__meta {
+  flex-shrink: 0;
+  text-align: right;
+  min-width: 120px;
+}
+
+.type-specimen__token {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  color: var(--color-primary);
+  display: block;
+}
+
+.type-specimen__size {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+/* ── Live Editable Area ── */
+
+.type-specimen__live {
+  background-color: var(--surface-2);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  font-size: var(--font-size-2xl);
+  color: var(--color-text);
+  min-height: 120px;
+  outline: none;
+  transition: border-color var(--duration-fast) var(--ease-default);
+}
+
+.type-specimen__live:focus {
+  border-color: var(--color-primary);
+}

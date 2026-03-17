@@ -1,0 +1,39 @@
+/* ============================================
+   Card Component
+   ============================================ */
+
+.card {
+  background-color: var(--surface-2);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color var(--duration-fast) var(--ease-default);
+}
+
+.card:hover {
+  border-color: var(--surface-border-hover);
+}
+
+.card__header {
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--surface-border);
+}
+
+.card__body {
+  padding: var(--space-4);
+}
+
+.card__footer {
+  padding: var(--space-4);
+  border-top: 1px solid var(--surface-border);
+}
+
+/* ── Interactive ── */
+
+.card--interactive {
+  cursor: pointer;
+}
+
+.card--interactive:hover {
+  box-shadow: var(--shadow-md);
+}

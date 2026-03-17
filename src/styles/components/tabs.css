@@ -1,0 +1,35 @@
+/* ============================================
+   Tabs Component
+   ============================================ */
+
+.tabs__list {
+  display: flex;
+  border-bottom: 1px solid var(--surface-border);
+  gap: 0;
+}
+
+.tabs__tab {
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+  transition: all var(--duration-fast) var(--ease-default);
+  font-family: var(--font-sans);
+}
+
+.tabs__tab:hover {
+  color: var(--color-text);
+  border-bottom-color: var(--color-primary);
+}
+
+.tabs__tab.active {
+  color: var(--color-text);
+  border-bottom-color: var(--color-primary);
+}
+
+.tabs__panel {
+  padding: var(--space-6) 0;
+}

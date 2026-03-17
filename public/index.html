@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EMBER Design System</title>
+  <meta name="description" content="EMBER Design System — Documentação e biblioteca de componentes">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../src/styles/tokens.css">
+  <link rel="stylesheet" href="../src/styles/base.css">
+  <link rel="stylesheet" href="../src/styles/layout.css">
+  <link rel="stylesheet" href="../src/styles/components/sidebar.css">
+  <link rel="stylesheet" href="../src/styles/components/button.css">
+  <link rel="stylesheet" href="../src/styles/components/input.css">
+  <link rel="stylesheet" href="../src/styles/components/tag.css">
+  <link rel="stylesheet" href="../src/styles/components/toggle.css">
+  <link rel="stylesheet" href="../src/styles/components/badge.css">
+  <link rel="stylesheet" href="../src/styles/components/skeleton.css">
+  <link rel="stylesheet" href="../src/styles/components/tooltip.css">
+  <link rel="stylesheet" href="../src/styles/components/card.css">
+  <link rel="stylesheet" href="../src/styles/components/alert.css">
+  <link rel="stylesheet" href="../src/styles/components/tabs.css">
+  <link rel="stylesheet" href="../src/styles/components/accordion.css">
+  <link rel="stylesheet" href="../src/styles/components/stat.css">
+  <link rel="stylesheet" href="../src/styles/components/navbar.css">
+  <link rel="stylesheet" href="../src/styles/components/hero.css">
+  <link rel="stylesheet" href="../src/styles/components/footer.css">
+  <link rel="stylesheet" href="../src/styles/components/color-swatch.css">
+  <link rel="stylesheet" href="../src/styles/components/type-specimen.css">
+  <link rel="stylesheet" href="../src/styles/components/code-block.css">
+
+  <!-- App -->
+  <script type="module" src="../src/js/app.js"></script>
+</head>
+<body>
+  <!-- Skip to content -->
+  <a href="#content" class="sr-only" style="position:absolute;z-index:999;padding:var(--space-2) var(--space-4);background:var(--color-primary);color:var(--color-text-inverse);top:0;left:0;" onfocus="this.style.position='fixed';this.classList.remove('sr-only')" onblur="this.style.position='absolute';this.classList.add('sr-only')">Pular para o conteúdo</a>
+
+  <!-- Mobile menu button -->
+  <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Alternar navegação">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+  </button>
+
+  <!-- Sidebar overlay (mobile) -->
+  <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+  <!-- Sidebar (fixed position) -->
+  <aside id="sidebar" class="sidebar" role="navigation" aria-label="Main navigation">
+    <div class="sidebar__logo">
+      <div class="sidebar__logo-text">EMBER</div>
+      <div class="sidebar__logo-sub">Sistema de Design</div>
+    </div>
+    <div class="sidebar__search">
+      <div class="sidebar__search-wrap">
+        <svg class="sidebar__search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" class="sidebar__search-input" placeholder="Buscar..." aria-label="Buscar na documentação">
+        <div class="search-results"></div>
+      </div>
+    </div>
+    <nav class="sidebar__nav" aria-label="Page navigation">
+      <!-- Rendered by sidebar.js -->
+    </nav>
+    <div class="sidebar__footer">
+      <span class="sidebar__version">v1.0.0</span>
+    </div>
+  </aside>
+
+  <!-- Main content -->
+  <main id="content" class="app__content" role="main">
+    <!-- Rendered by router -->
+  </main>
+</body>
+</html>

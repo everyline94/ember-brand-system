@@ -1,0 +1,54 @@
+/* ============================================
+   Color Swatch Component
+   ============================================ */
+
+.color-swatch {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition:
+    transform var(--duration-fast) var(--ease-default),
+    box-shadow var(--duration-fast) var(--ease-default);
+  border: 1px solid var(--surface-border);
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.color-swatch:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.color-swatch__name {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  margin-top: var(--space-2);
+}
+
+.color-swatch__hex {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+/* ── Text Color Variants ── */
+
+.color-swatch--light {
+  color: var(--color-neutral-900);
+}
+
+.color-swatch--light .color-swatch__hex {
+  color: var(--color-neutral-900);
+  opacity: 0.6;
+}
+
+.color-swatch--dark {
+  color: var(--color-neutral-0);
+}
+
+.color-swatch--dark .color-swatch__hex {
+  color: var(--color-neutral-0);
+  opacity: 0.6;
+}

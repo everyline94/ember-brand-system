@@ -1,0 +1,46 @@
+/* ============================================
+   Tag Component
+   ============================================ */
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  border: 1px solid;
+  line-height: var(--line-height-normal);
+}
+
+/* ── Variants ── */
+
+.tag--default {
+  border-color: var(--color-neutral-600);
+  color: var(--color-neutral-300);
+  background-color: transparent;
+}
+
+.tag--primary {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background-color: var(--color-primary-muted);
+}
+
+.tag--success {
+  border-color: var(--color-success);
+  color: var(--color-success);
+  background-color: var(--color-success-muted);
+}
+
+.tag--warning {
+  border-color: var(--color-warning);
+  color: var(--color-warning);
+  background-color: var(--color-warning-muted);
+}
+
+.tag--error {
+  border-color: var(--color-error);
+  color: var(--color-error);
+  background-color: var(--color-error-muted);
+}

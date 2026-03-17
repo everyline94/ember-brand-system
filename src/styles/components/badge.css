@@ -1,0 +1,37 @@
+/* ============================================
+   Badge Component
+   ============================================ */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  line-height: var(--line-height-normal);
+}
+
+/* ── Variants ── */
+
+.badge--stable {
+  color: var(--color-success);
+  background-color: var(--color-success-muted);
+}
+
+.badge--beta {
+  color: var(--color-warning);
+  background-color: var(--color-warning-muted);
+}
+
+.badge--new {
+  color: var(--color-info);
+  background-color: var(--color-info-muted);
+}
+
+.badge--deprecated {
+  color: var(--color-error);
+  background-color: var(--color-error-muted);
+}

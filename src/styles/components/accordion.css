@@ -1,0 +1,41 @@
+/* ============================================
+   Accordion Component
+   ============================================ */
+
+.accordion__item {
+  border-bottom: 1px solid var(--surface-border);
+}
+
+.accordion__trigger {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-4);
+  background: transparent;
+  border: none;
+  color: var(--color-text);
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+  font-family: var(--font-sans);
+  text-align: left;
+}
+
+.accordion__trigger-icon {
+  transition: transform var(--duration-fast) var(--ease-default);
+}
+
+.accordion__item.open .accordion__trigger-icon {
+  transform: rotate(180deg);
+}
+
+.accordion__content {
+  padding: 0 var(--space-4) var(--space-4);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  display: none;
+}
+
+.accordion__item.open .accordion__content {
+  display: block;
+}
